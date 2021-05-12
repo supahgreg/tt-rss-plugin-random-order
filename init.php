@@ -14,7 +14,7 @@ class Scored_Oldest_First extends Plugin {
 
 	function hook_headlines_custom_sort_override($order) {
 		if ($order == "dates_reverse_scored") {
-			return [ "score DESC, updated", true ];
+			return [ "score DESC, updated", false ];
 		} else {
 			return [ "", false ];
 		}
